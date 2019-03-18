@@ -16,11 +16,11 @@
 
 一个接口的开发，比如Java用SpringBoot，Mybatis来开发一般来说就像下面这个流程
 
-![1545468341131](assets/1545468341131.png)
+![1545468341131](https://raw.githubusercontent.com/TommyLemon/APIJSON/master/assets/1545468341131.png)
 
 部署上这个项目后，流程变成了这样
 
-![1545468361962](assets/1545468361962.png)
+![1545468361962](https://raw.githubusercontent.com/TommyLemon/APIJSON/master/assets/1545468361962.png)
 
 换句说，使用这个项目作为后端的支持的话，是不需要对每个表写增删改等接口的，只需在该项目连接的数据里进行表的创建，以及配置接口权限即可。无需进行过多的开发，哪怕是要改结构也仅仅只需要修改表字段而已。想想仅仅是部署一个后端项目，现在需要些的接口就基本写好了，直接调用就行了，是不是挺爽的。
 
